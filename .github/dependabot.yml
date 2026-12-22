@@ -9,7 +9,7 @@ updates:
     directories:
       - "/"
       - "/docs"
-      - "/test/jet"
+      - "/test/qa"
     schedule:
       interval: "daily"
     groups:
