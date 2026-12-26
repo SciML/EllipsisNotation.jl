@@ -18,8 +18,8 @@ run_qa(EllipsisNotation)
         @test_opt EllipsisNotation._ndims_index(())
         @test_opt EllipsisNotation._ndims_index((1,))
         @test_opt EllipsisNotation._ndims_index((1, 2, 3))
-        @test_opt EllipsisNotation._ndims_index((..,))
-        @test_opt EllipsisNotation._ndims_index((.., 1, 2))
+        @test_opt EllipsisNotation._ndims_index(((..),))
+        @test_opt EllipsisNotation._ndims_index(((..), 1, 2))
     end
 
     @testset "array indexing" begin
