@@ -80,7 +80,6 @@ end
 @inline _ndims_index1(::CartesianIndex{N}) where {N} = N
 @inline _ndims_index1(::AbstractArray{Bool, N}) where {N} = N
 @inline _ndims_index1(::AbstractArray{<:CartesianIndex{N}}) where {N} = N
-@inline _ndims_index1(::Ellipsis) = 1
 
 export ..
 
