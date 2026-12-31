@@ -14,12 +14,12 @@ using Test
         @test test_ndims_simple() == 1
 
         @check_allocs function test_ndims_with_ellipsis()
-            EllipsisNotation._ndims_index((..,))
+            EllipsisNotation._ndims_index(((..),))
         end
         @test test_ndims_with_ellipsis() == 1
 
         @check_allocs function test_ndims_mixed()
-            EllipsisNotation._ndims_index((.., 1, 2))
+            EllipsisNotation._ndims_index(((..), 1, 2))
         end
         @test test_ndims_mixed() == 3
 
